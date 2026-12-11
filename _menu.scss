@@ -1,0 +1,133 @@
+
+.menu-nuli{
+    min-height: 14rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255, 0, 0, 0.768);
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 5rem;
+    margin-bottom: 10rem;
+}
+.menu-erti{
+        display: flex;
+align-items: center;
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    margin-bottom: 1rem;
+  
+
+button{
+    width: 12rem;
+    height: 2.5rem;
+    background-color: red;
+    border: none;
+    border-radius:8px ;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+}
+   img{
+    max-width: 100%;
+
+    max-width: 30rem;
+   height: auto;
+    object-fit: cover;
+    transition: 0.4s;
+ }
+  b{
+        font-size: 2.2rem;
+  color: red;
+    }
+    p{
+        font-size: 18px;
+   
+    }
+   .menu-erti-marcxena{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+padding: 20px;
+    justify-content: center;
+    background-color: rgba(211, 211, 211, 0.199);
+min-height: 25rem;
+color: black;
+gap: 13px;
+   }
+}
+@media(max-width:800px){
+
+    .index-main{
+        justify-content: center;
+    }
+
+    .menu-erti{
+        flex-direction: column;
+width: 100%;
+margin: 0;
+img{
+    width: 100%;
+}
+    }
+
+}
+
+.menu-meore{
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+    justify-content: center;
+
+margin: 40px;
+    display: flex;
+    
+   flex-wrap: wrap;
+    gap: 20px;
+    
+    .menu-burgers{
+        display: flex;
+        flex-direction: column;
+       width: 100%;
+        max-width: 25rem;
+        height: 25rem;
+    padding: 30px;
+      align-items: center;
+      gap: 10px;
+
+
+     
+        background-color: white;
+border-radius: 13px;
+box-shadow: 4px 4px red;
+border: red solid 2px;
+        img{
+            width: 14rem;
+            height: 13rem;
+        
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            width: 12rem;
+            height: 3rem;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border-radius: 10px;
+transition: 0.4s;
+        }
+        a:hover{
+            background-color: rgb(187, 13, 13);
+        }
+    }
+}
+@media(max-width:960px){
+    .menu-meore{
+        margin: 0;
+    }
+}

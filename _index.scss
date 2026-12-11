@@ -1,0 +1,380 @@
+.index-main{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+.index-pirveli {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  object-fit: contain;
+
+  .index-pirveli-zed {
+    position: absolute;
+    width: 100%;
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+
+    b {
+      font-size: 5.5rem;
+      color: white;
+      text-shadow: 5px 4px black;
+    }
+
+    p {
+      font-size: 22px;
+      color: white;
+    }
+    button{
+        color:white;
+        background-color: rgb(229, 13, 13);
+        border: none;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 17rem;
+        height: 3rem;
+        font-size: 20px;
+        font-weight: bold;
+   margin: 20px;
+   transition: .4s;
+    }
+    button:hover{
+        background-color: rgb(188, 8, 8);
+        cursor: pointer;
+    }
+  }
+
+  img {
+    width: 100%;
+    max-width: 95%;
+    height: auto;
+    display: block;
+  
+  }
+
+  @media (max-width: 960px) {
+    flex-direction: column;
+
+    .index-pirveli-zed {
+      position: static; 
+      order: 1; 
+      max-width: 95%;
+      text-align: center;
+      margin-bottom: 20px;
+
+      b {
+        font-size: 3rem;
+        color: black;
+        text-shadow: none;
+      }
+
+      p {
+        font-size: 17px;
+        color: black;
+      }
+      img{
+  object-fit: contain;
+      }
+    }
+
+
+  }
+}
+.index-meore{
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+    justify-content: center;
+
+
+    display: flex;
+    
+   flex-wrap: wrap;
+    gap: 20px;
+    
+    .burgers{
+        display: flex;
+        flex-direction: column;
+       width: 100%;
+        max-width: 25rem;
+        height: 20rem;
+
+      align-items: center;
+margin-top: 20px;
+     
+        background-color: white;
+border-radius: 13px;
+box-shadow: 4px 4px red;
+border: red solid 2px;
+        img{
+            width: 14rem;
+            height: 13rem;
+        
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            width: 8rem;
+            height: 3rem;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border-radius: 10px;
+transition: 0.4s;
+        }
+        a:hover{
+            background-color: rgb(187, 13, 13);
+        }
+    }
+}
+
+.index-mesame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 30px;
+
+  .index-mesame-zeda {
+    position: absolute;
+    width: 100%;
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+
+    b {
+      font-size: 5.5rem;
+      color: white;
+      text-shadow: 5px 4px black;
+    }
+
+    p {
+      font-size: 22px;
+      color: white;
+    }
+    button{
+        color:white;
+        background-color: rgb(229, 13, 13);
+        border: none;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 17rem;
+        height: 3rem;
+        font-size: 20px;
+        font-weight: bold;
+   margin: 20px;
+   transition: .4s;
+    }
+    button:hover{
+        background-color: rgb(188, 8, 8);
+        cursor: pointer;
+    }
+  }
+
+  img {
+    width: 100%;
+    max-width: 95%;
+    height: auto;
+    display: block;
+  
+    
+  }
+
+  @media (max-width: 960px) {
+    flex-direction: column;
+
+    .index-mesame-zeda {
+      position: static; 
+      order: 1; 
+      width: 100%;
+      max-width: 95%;
+      text-align: center;
+      margin-bottom: 20px;
+      background-color: red; 
+      height: 20rem;
+
+      b {
+        font-size: 3rem;
+        color: white;
+        text-shadow: none;
+      }
+
+      p {
+        font-size: 17px;
+        color: rgb(253, 252, 252);
+      }
+   img{
+    object-fit: contain;
+   }
+    }
+
+
+  }
+}
+
+.index-otxi{
+        display: flex;
+align-items: center;
+    width: 100%;
+    max-width: 95%;
+  margin: 20px;
+
+
+
+   img{
+  width: 100%;
+    max-width: 50rem;
+   height: auto;
+    object-fit: cover;
+    transition: 0.4s;
+ }
+  b{
+        font-size: 2.2rem;
+  color: red;
+    }
+    p{
+        font-size: 18px;
+   
+    }
+   .index-otxi-marjvena{
+    display: flex;
+  align-items: end;
+    flex-direction: column;
+    flex-wrap: wrap;
+padding: 20px;
+    justify-content: center;
+    background-color: rgba(211, 211, 211, 0.199);
+min-height: 25rem;
+color: black;
+gap:20PX;
+padding: 20px;
+button{
+    width: 10rem;
+    height: 2.5rem;
+    background-color: red;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.4s;
+
+}
+    button:hover{
+    background-color: rgb(126, 5, 5);
+    cursor: pointer;
+}
+
+   }
+}
+@media(max-width:960px){
+
+    .index-otxi{
+        flex-direction: column;
+width: 100%;
+
+    
+    }
+
+}
+.index-mexute {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 50px;
+margin-top: 50px;
+  .index-mexute-zeda {
+    position: absolute;
+    width: 100%;
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+
+    b {
+      font-size: 5.5rem;
+      color: white;
+      text-shadow: 5px 4px black;
+    }
+
+    p {
+      font-size: 22px;
+      color: white;
+    }
+    button{
+        color:rgb(223, 7, 7);
+        background-color: rgb(246, 245, 245);
+        border: none;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 17rem;
+        height: 3rem;
+        font-size: 20px;
+        font-weight: bold;
+   margin: 20px;
+   transition: .4s;
+    }
+    button:hover{
+        background-color: rgb(177, 9, 9);
+        cursor: pointer;
+        color: white;
+    }
+  }
+
+  img {
+    width: 100%;
+    max-width: 95%;
+    height: auto;
+    display: block;
+  }
+
+  @media (max-width: 960px) {
+    flex-direction: column;
+
+    .index-mexute-zeda {
+      position: static; 
+      order: 1; 
+      width: 100%;
+      max-width: 95%;
+      text-align: center;
+      margin-bottom: 20px;
+      background-color: red; 
+      height: 20rem;
+
+      b {
+        font-size: 3rem;
+        color: white;
+        text-shadow: none;
+      }
+
+      p {
+        font-size: 17px;
+        color: rgb(253, 252, 252);
+      }
+      img{
+        object-fit: contain;
+      }
+    }
+
+
+  }
+}
+
+    
+

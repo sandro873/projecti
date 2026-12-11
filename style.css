@@ -1,0 +1,1696 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  font-family: "poppins", sans-serif;
+}
+
+.about-main {
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-story {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  min-height: 20rem;
+  animation: right 1s;
+}
+.about-story img {
+  width: 100%;
+  max-width: 50rem;
+  height: 30rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.about-story .story-marjvena {
+  background-color: #cf2e2e;
+  padding: 20px;
+  max-width: 50rem;
+  color: white;
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.about-story .story-marjvena h1 {
+  font-size: 7rem;
+  position: relative;
+  right: 11rem;
+  text-shadow: 8px 2px red;
+}
+.about-story .story-marjvena p {
+  font-size: 1.5rem;
+  display: flex;
+}
+
+@media (max-width: 800px) {
+  .about-story {
+    flex-direction: column;
+    width: 100%;
+    margin-top: -5rem;
+    margin: 0;
+  }
+  .about-story img {
+    min-height: 20rem;
+    width: 100%;
+  }
+  h1 {
+    left: 0;
+  }
+}
+.about-shua {
+  display: flex;
+  width: 100%;
+  min-height: 6rem;
+  justify-content: center;
+  margin-top: 20px;
+}
+.about-shua b {
+  min-height: 6rem;
+  width: 2rem;
+  background-color: red;
+}
+.about-shua span {
+  display: flex;
+  width: 100%;
+  max-width: 12rem;
+  min-height: 6rem;
+  background-color: white;
+  align-items: center;
+  color: red;
+  font-weight: bold;
+  font-size: 1.4rem;
+  justify-content: center;
+}
+.about-shua .about-shua-marjvena {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 6rem;
+  background-color: grey;
+  width: 100%;
+  max-width: 50rem;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+.about-shua .about-shua-marjvena p {
+  padding: 3px;
+  width: 10rem;
+  min-height: 2.5rem;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: red;
+  font-weight: bold;
+  transition: 0.5s;
+}
+
+.about-shua-marjvena p:hover {
+  cursor: pointer;
+  background-color: rgb(145, 7, 7);
+  color: white;
+}
+
+.about-main-title {
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.about-main-xalxi {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+.about-main-xalxi img {
+  width: 100%;
+  max-width: 100%;
+  height: 35rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.about-main-xalxi .about-main-xalxi-marjvena {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+  background-color: rgba(211, 211, 211, 0.148);
+  min-height: 20rem;
+  color: black;
+  width: 100%;
+  max-width: 50rem;
+}
+.about-main-xalxi .about-main-xalxi-marjvena b {
+  font-size: 2.3rem;
+  color: red;
+}
+.about-main-xalxi .about-main-xalxi-marjvena p {
+  font-size: 18px;
+}
+
+.about-main-cafe {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+.about-main-cafe img {
+  width: 100%;
+  max-width: 50rem;
+  height: 35rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.about-main-cafe b {
+  font-size: 2.2rem;
+  color: red;
+}
+.about-main-cafe p {
+  font-size: 18px;
+}
+.about-main-cafe .about-main-cafe-marjvena {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+  background-color: rgba(211, 211, 211, 0.199);
+  min-height: 25rem;
+  color: black;
+}
+
+@media (max-width: 800px) {
+  .about-main-xalxi {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+  }
+  .about-main-xalxi img {
+    width: 100%;
+  }
+  .about-main-cafe {
+    flex-direction: column-reverse;
+    margin: 0;
+  }
+}
+.about-story img:hover {
+  cursor: pointer;
+  scale: 1.1;
+}
+
+.about-main-cafe img:hover {
+  cursor: pointer;
+  scale: 1.1;
+}
+
+.about-main-xalxi img:hover {
+  cursor: pointer;
+  scale: 1.1;
+}
+
+.about-didi {
+  width: 100%;
+  max-width: 100%;
+  background-color: red;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 2rem;
+}
+.about-didi .about-didi-zeda {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  height: auto;
+  animation: right 1s;
+}
+.about-didi .about-didi-zeda img {
+  width: 100%;
+  height: 30rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.about-didi .about-didi-zeda .about-didi-zeda-marjvena {
+  padding: 20px;
+  max-width: 50rem;
+  color: white;
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.about-didi .about-didi-zeda .about-didi-zeda-marjvena h1 {
+  font-size: 5rem;
+  position: relative;
+  right: 11rem;
+  text-shadow: 8px 2px black;
+}
+.about-didi .about-didi-zeda .about-didi-zeda-marjvena p {
+  font-size: 1.5rem;
+  display: flex;
+}
+.about-didi .about-fotoebi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+.about-didi .about-fotoebi img {
+  height: 16rem;
+  width: 18rem;
+  border-radius: 9px;
+  transition: 0.4s;
+}
+.about-didi .about-fotoebi img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .about-didi {
+    padding: 0;
+    padding-top: 20px;
+  }
+  .about-didi-zeda {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+  .about-didi-zeda img {
+    min-height: 20rem;
+    width: 100%;
+  }
+  .about-didi-zeda-marjvena h1 {
+    left: 0;
+    position: static;
+    font-size: 4rem;
+  }
+}
+.about-main-title-white {
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 2.5rem;
+  display: flex;
+  justify-content: center;
+  color: white;
+}
+
+.contact-meore {
+  height: 100vh;
+  display: flex;
+}
+
+.contact-main-marcxena {
+  height: 100%;
+  width: 50%;
+  background-color: red;
+}
+.contact-main-marcxena .marcxena-search {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(62, 62, 62);
+  padding: 20px;
+  gap: 20px;
+  color: white;
+  flex-wrap: wrap;
+}
+.contact-main-marcxena .marcxena-search b {
+  font-size: 5rem;
+}
+.contact-main-marcxena .marcxena-search input {
+  border: none;
+  background-color: rgb(62, 62, 62);
+  border-bottom: 2px solid white;
+  width: 100%;
+  max-width: 95%;
+  height: 2rem;
+  color: lightgrey;
+  font-size: 18px;
+}
+.contact-main-marcxena .marcxena-find {
+  background-color: white;
+  height: 50%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  border: 3px solid black;
+}
+
+iframe {
+  min-height: 100%;
+  width: 50%;
+}
+
+@media (max-width: 900px) {
+  .contact-meore {
+    flex-direction: column;
+    height: auto;
+  }
+  .contact-meore .contact-main-marcxena {
+    width: 100%;
+  }
+  .contact-meore iframe {
+    width: 100%;
+  }
+}
+.contact-qveda {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
+}
+.contact-qveda .contact-mesame {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 30rem;
+  min-height: 35rem;
+  align-items: center;
+  gap: 10px;
+}
+.contact-qveda .contact-mesame b {
+  font-size: 2rem;
+  color: red;
+}
+.contact-qveda .contact-mesame p {
+  font-size: 18px;
+}
+.contact-qveda .contact-mesame button {
+  border: none;
+  height: 2.5rem;
+  width: 20rem;
+  border-radius: 8px;
+  background-color: red;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: 0.4s;
+}
+.contact-qveda .contact-mesame button:hover {
+  background-color: rgb(168, 10, 10);
+  cursor: pointer;
+}
+.contact-qveda .contact-mesame img {
+  width: 100%;
+  height: 24rem;
+}
+
+@media (max-width: 900px) {
+  .contact-qveda {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.menu-nuli {
+  min-height: 14rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(255, 0, 0, 0.768);
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 5rem;
+  margin-bottom: 10rem;
+}
+
+.menu-erti {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.menu-erti button {
+  width: 12rem;
+  height: 2.5rem;
+  background-color: red;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 17px;
+}
+.menu-erti img {
+  max-width: 100%;
+  max-width: 30rem;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.menu-erti b {
+  font-size: 2.2rem;
+  color: red;
+}
+.menu-erti p {
+  font-size: 18px;
+}
+.menu-erti .menu-erti-marcxena {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+  background-color: rgba(211, 211, 211, 0.199);
+  min-height: 25rem;
+  color: black;
+  gap: 13px;
+}
+
+@media (max-width: 800px) {
+  .index-main {
+    justify-content: center;
+  }
+  .menu-erti {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+  }
+  .menu-erti img {
+    width: 100%;
+  }
+}
+.menu-meore {
+  width: 100%;
+  max-width: 100%;
+  min-height: auto;
+  justify-content: center;
+  margin: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.menu-meore .menu-burgers {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 25rem;
+  height: 25rem;
+  padding: 30px;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  border-radius: 13px;
+  box-shadow: 4px 4px red;
+  border: red solid 2px;
+}
+.menu-meore .menu-burgers img {
+  width: 14rem;
+  height: 13rem;
+}
+.menu-meore .menu-burgers a {
+  text-decoration: none;
+  color: white;
+  width: 12rem;
+  height: 3rem;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+.menu-meore .menu-burgers a:hover {
+  background-color: rgb(187, 13, 13);
+}
+
+@media (max-width: 960px) {
+  .menu-meore {
+    margin: 0;
+  }
+}
+.login-main {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 48rem;
+}
+.signup .signup-marcxena {
+  height: 100%;
+  width: 50%;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.signup .signup-marcxena button {
+  height: 2.5rem;
+  width: 18rem;
+  border: none;
+  border-radius: 7px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  border: 2px solid black;
+  transition: 0.4s;
+}
+.signup .signup-marcxena button:hover {
+  background-color: rgb(146, 14, 14);
+  cursor: pointer;
+}
+.signup .signup-marcxena .marcxena-zeda {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 8px;
+  min-height: 70%;
+  background-color: rgba(211, 211, 211, 0.19);
+  border-radius: 15px;
+}
+.signup .signup-marcxena .marcxena-zeda label, .signup .signup-marcxena .marcxena-zeda input {
+  display: block;
+}
+.signup .signup-marcxena .marcxena-zeda b {
+  font-size: 1.5rem;
+}
+.signup .signup-marcxena .marcxena-zeda .contact {
+  display: flex;
+  gap: 20px;
+}
+.signup .signup-marcxena .marcxena-zeda .contact label {
+  display: block;
+}
+.signup .signup-marcxena .marcxena-zeda .contact input {
+  width: 100%;
+}
+.signup .signup-marcxena .marcxena-zeda input {
+  min-height: 2.5rem;
+  width: 99%;
+  border-radius: 7px;
+  border: 2px solid black;
+}
+.signup .signup-marcxena .enhanced {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-height: 20%;
+}
+.signup .signup-marcxena .enhanced b {
+  font-size: 1.5rem;
+}
+.signup .signup-marcxena .enhanced p {
+  font-size: 13px;
+}
+
+* {
+  font-family: "poppins", sans-serif;
+}
+
+.header-zeda {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+  align-items: center;
+  min-height: 5rem;
+  background-color: black;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.header-zeda button {
+  width: 8rem;
+  height: 3rem;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+  padding: 10px;
+  color: white;
+  transition: 0.4s;
+}
+
+.header-qveda {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  max-width: 100%;
+}
+.header-qveda .poto {
+  width: 15rem;
+  height: 15rem;
+  position: relative;
+  bottom: 4rem;
+  right: 1rem;
+}
+.header-qveda .navbar {
+  display: flex;
+  max-width: 60rem;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 9rem;
+  justify-content: end;
+  align-items: center;
+  color: black;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.header-qveda .navbar #navbarDrawer {
+  height: 25rem;
+}
+.header-qveda .navbar .conteiner-fluid {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+.header-qveda .navbar .navbar-nav,
+.header-qveda .navbar .drawer-body-shua {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: auto;
+}
+.header-qveda .navbar .header-qveda-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px black solid;
+  width: 10rem;
+  height: 2.79rem;
+  border-radius: 10px;
+  color: rgb(4, 4, 4);
+  gap: 5px;
+}
+.header-qveda .navbar .header-qveda-search i {
+  color: black;
+  font-size: 2rem;
+}
+.header-qveda .navbar a {
+  color: black;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: bold;
+  transition: 0.4s;
+}
+.header-qveda .navbar a i {
+  font-size: 2.5rem;
+}
+.header-qveda .navbar .drawer-body-shua {
+  gap: 10px;
+}
+.header-qveda .navbar .drawer-body-shua .nav-link {
+  color: black;
+  font-weight: bold;
+}
+.header-qveda nav a:hover {
+  color: rgba(0, 0, 0, 0.592);
+}
+.header-qveda .header-zeda button:hover {
+  background-color: rgba(187, 12, 12, 0.648);
+}
+@media (max-width: 900px) {
+  .header-qveda .poto {
+    width: 10rem;
+    height: 10rem;
+  }
+}
+@media (max-width: 1027px) {
+  .header-qveda #navbarDrawer {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    background-color: black;
+    min-height: 20rem;
+  }
+  .header-qveda #navbarDrawer .drawer-body {
+    display: flex;
+  }
+  .header-qveda #navbarDrawer .drawer-body .drawer-body,
+  .header-qveda #navbarDrawer .drawer-body .navbar-nav,
+  .header-qveda #navbarDrawer .drawer-body .drawer-body-shua {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  .header-qveda #navbarDrawer .drawer-body .header-qveda-search {
+    border-bottom: 2px solid lightgray;
+    width: 100%;
+    border-radius: 0;
+    display: flex;
+    padding-left: 40px;
+    justify-content: flex-start;
+    border-top: 2px solid lightgray;
+  }
+  .header-qveda #navbarDrawer .drawer-body .header-qveda-search i {
+    color: white;
+    font-size: 22px;
+  }
+  .header-qveda #navbarDrawer .nav-link {
+    font-weight: bold;
+    color: white;
+    font-size: 2rem;
+    padding-left: 80px;
+  }
+}
+
+footer {
+  min-height: 15%;
+  width: 100%;
+  max-width: 100%;
+  color: white;
+  background-color: black;
+}
+footer .footer-zeda {
+  display: flex;
+  justify-content: space-evenly;
+  align-content: center;
+  padding: 10px;
+  border-bottom: solid 2px white;
+  height: 50%;
+  flex-wrap: wrap;
+  background-color: white;
+  color: black;
+}
+footer img {
+  width: 15rem;
+  height: 15rem;
+}
+footer .footer-marcxena {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+footer .footer-marcxena-marjvena {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+footer .footer-marcxena-marjvena p {
+  font-weight: bold;
+}
+footer .footer-marcxena-marjvena p:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+footer .footer-marcxena-marcxena {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+footer .footer-marcxena-marcxena p {
+  font-weight: bold;
+}
+footer .footer-marcxena-marcxena p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer-marjvena {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  font-size: 1.2rem;
+  gap: 40px;
+  padding-bottom: 40px;
+  padding: 10px;
+}
+.footer-marjvena p {
+  font-weight: bold;
+  font-size: 25px;
+}
+.footer-marjvena button {
+  min-height: 3rem;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(197, 3, 3);
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+  width: 100%;
+  max-width: 30rem;
+  transition: 0.2s;
+}
+.footer-marjvena img {
+  height: 5rem;
+  width: 15rem;
+  justify-content: center;
+}
+@media (max-width: 500px) {
+  .footer-marjvena .footer-zeda {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .footer-marjvena .footer-marjvena img {
+    justify-content: center;
+  }
+  .footer-marjvena .footer-qveduka {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+  .footer-marjvena .qveda-marcxena {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+.iconebi {
+  display: flex;
+  gap: 15px;
+}
+.iconebi i {
+  font-size: 25px;
+  height: 2.4rem;
+  width: 2.3rem;
+  background-color: black;
+  color: white;
+  padding-top: 6px;
+  border-radius: 5px;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.iconebi i:hover {
+  cursor: pointer;
+  background-color: red;
+}
+
+.footer-marjvena button:hover {
+  cursor: pointer;
+  background-color: rgb(166, 8, 8);
+}
+
+.footer-qveduka {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  min-height: 5rem;
+  align-items: center;
+  font-weight: bold;
+  flex-wrap: wrap;
+}
+
+.zeda-zeda {
+  min-height: 5rem;
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+.zeda-zeda button {
+  color: white;
+  background-color: black;
+  border: 1px solid white;
+  height: 3rem;
+  width: 8rem;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+.zeda-zeda .zeda-zeda-contact {
+  background-color: red;
+  border: none;
+  transition: 0.4s;
+}
+.zeda-zeda .zeda-zeda-contact:hover {
+  background-color: white;
+  color: red;
+  cursor: pointer;
+}
+.zeda-zeda .zeda-zeda-return {
+  transition: 0.4s;
+}
+.zeda-zeda .zeda-zeda-return:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+
+* {
+  font-family: "poppins", sans-serif;
+}
+
+.logo-main {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+}
+
+.crew-pirveli {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  height: auto;
+  animation: right 1s;
+}
+.crew-pirveli img {
+  width: 100%;
+  height: 30rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.crew-pirveli .crew-marjvena {
+  background-color: #cf2e2e;
+  padding: 20px;
+  max-width: 50rem;
+  color: white;
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.crew-pirveli .crew-marjvena h1 {
+  font-size: 7rem;
+  position: relative;
+  right: 11rem;
+  text-shadow: 8px 2px red;
+}
+.crew-pirveli .crew-marjvena p {
+  font-size: 1.5rem;
+  display: flex;
+}
+
+@media (max-width: 800px) {
+  .crew-pirveli {
+    flex-direction: column;
+    width: 100%;
+    margin-top: -5rem;
+    margin: 0;
+  }
+  .crew-pirveli img {
+    min-height: 20rem;
+    width: 100%;
+  }
+  h1 {
+    left: 0;
+  }
+}
+.crew-didi {
+  width: 100%;
+  max-width: 100%;
+  background-color: gray;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.crew-didi .crew-zeda {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  height: auto;
+  animation: right 1s;
+}
+.crew-didi .crew-zeda img {
+  width: 100%;
+  height: 30rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.crew-didi .crew-zeda .crew-zeda-marjvena {
+  padding: 20px;
+  max-width: 50rem;
+  color: white;
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.crew-didi .crew-zeda .crew-zeda-marjvena h1 {
+  font-size: 7rem;
+  position: relative;
+  right: 11rem;
+  text-shadow: 8px 2px black;
+}
+.crew-didi .crew-zeda .crew-zeda-marjvena p {
+  font-size: 1.5rem;
+  display: flex;
+}
+.crew-didi .crew-fotoebi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+.crew-didi .crew-fotoebi img {
+  height: 16rem;
+  width: 18rem;
+  border-radius: 9px;
+  transition: 0.4s;
+}
+.crew-didi .crew-fotoebi img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .crew-didi {
+    padding: 0;
+    padding-top: 20px;
+  }
+  .crew-zeda {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+  .crew-zeda img {
+    min-height: 20rem;
+    width: 100%;
+  }
+  .crew-zeda-marjvena h1 {
+    left: 0;
+    position: static;
+    font-size: 4rem;
+  }
+}
+.index-main {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.index-pirveli {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.index-pirveli .index-pirveli-zed {
+  position: absolute;
+  width: 100%;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.index-pirveli .index-pirveli-zed b {
+  font-size: 5.5rem;
+  color: white;
+  text-shadow: 5px 4px black;
+}
+.index-pirveli .index-pirveli-zed p {
+  font-size: 22px;
+  color: white;
+}
+.index-pirveli .index-pirveli-zed button {
+  color: white;
+  background-color: rgb(229, 13, 13);
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 17rem;
+  height: 3rem;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px;
+  transition: 0.4s;
+}
+.index-pirveli .index-pirveli-zed button:hover {
+  background-color: rgb(188, 8, 8);
+  cursor: pointer;
+}
+.index-pirveli img {
+  width: 100%;
+  max-width: 95%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 960px) {
+  .index-pirveli {
+    flex-direction: column;
+  }
+  .index-pirveli .index-pirveli-zed {
+    position: static;
+    order: 1;
+    max-width: 95%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .index-pirveli .index-pirveli-zed b {
+    font-size: 3rem;
+    color: black;
+    text-shadow: none;
+  }
+  .index-pirveli .index-pirveli-zed p {
+    font-size: 17px;
+    color: black;
+  }
+  .index-pirveli .index-pirveli-zed img {
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+}
+
+.index-meore {
+  width: 100%;
+  max-width: 100%;
+  min-height: auto;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.index-meore .burgers {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 25rem;
+  height: 20rem;
+  align-items: center;
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 13px;
+  box-shadow: 4px 4px red;
+  border: red solid 2px;
+}
+.index-meore .burgers img {
+  width: 14rem;
+  height: 13rem;
+}
+.index-meore .burgers a {
+  text-decoration: none;
+  color: white;
+  width: 8rem;
+  height: 3rem;
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+.index-meore .burgers a:hover {
+  background-color: rgb(187, 13, 13);
+}
+
+.index-mesame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 30px;
+}
+.index-mesame .index-mesame-zeda {
+  position: absolute;
+  width: 100%;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.index-mesame .index-mesame-zeda b {
+  font-size: 5.5rem;
+  color: white;
+  text-shadow: 5px 4px black;
+}
+.index-mesame .index-mesame-zeda p {
+  font-size: 22px;
+  color: white;
+}
+.index-mesame .index-mesame-zeda button {
+  color: white;
+  background-color: rgb(229, 13, 13);
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 17rem;
+  height: 3rem;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px;
+  transition: 0.4s;
+}
+.index-mesame .index-mesame-zeda button:hover {
+  background-color: rgb(188, 8, 8);
+  cursor: pointer;
+}
+.index-mesame img {
+  width: 100%;
+  max-width: 95%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 960px) {
+  .index-mesame {
+    flex-direction: column;
+  }
+  .index-mesame .index-mesame-zeda {
+    position: static;
+    order: 1;
+    width: 100%;
+    max-width: 95%;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: red;
+    height: 20rem;
+  }
+  .index-mesame .index-mesame-zeda b {
+    font-size: 3rem;
+    color: white;
+    text-shadow: none;
+  }
+  .index-mesame .index-mesame-zeda p {
+    font-size: 17px;
+    color: rgb(253, 252, 252);
+  }
+  .index-mesame .index-mesame-zeda img {
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+}
+
+.index-otxi {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 95%;
+  margin: 20px;
+}
+.index-otxi img {
+  width: 100%;
+  max-width: 50rem;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.index-otxi b {
+  font-size: 2.2rem;
+  color: red;
+}
+.index-otxi p {
+  font-size: 18px;
+}
+.index-otxi .index-otxi-marjvena {
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+  background-color: rgba(211, 211, 211, 0.199);
+  min-height: 25rem;
+  color: black;
+  gap: 20PX;
+  padding: 20px;
+}
+.index-otxi .index-otxi-marjvena button {
+  width: 10rem;
+  height: 2.5rem;
+  background-color: red;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.4s;
+}
+.index-otxi .index-otxi-marjvena button:hover {
+  background-color: rgb(126, 5, 5);
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .index-otxi {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+.index-mexute {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 50px;
+  margin-top: 50px;
+}
+.index-mexute .index-mexute-zeda {
+  position: absolute;
+  width: 100%;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.index-mexute .index-mexute-zeda b {
+  font-size: 5.5rem;
+  color: white;
+  text-shadow: 5px 4px black;
+}
+.index-mexute .index-mexute-zeda p {
+  font-size: 22px;
+  color: white;
+}
+.index-mexute .index-mexute-zeda button {
+  color: rgb(223, 7, 7);
+  background-color: rgb(246, 245, 245);
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 17rem;
+  height: 3rem;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px;
+  transition: 0.4s;
+}
+.index-mexute .index-mexute-zeda button:hover {
+  background-color: rgb(177, 9, 9);
+  cursor: pointer;
+  color: white;
+}
+.index-mexute img {
+  width: 100%;
+  max-width: 95%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 960px) {
+  .index-mexute {
+    flex-direction: column;
+  }
+  .index-mexute .index-mexute-zeda {
+    position: static;
+    order: 1;
+    width: 100%;
+    max-width: 95%;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: red;
+    height: 20rem;
+  }
+  .index-mexute .index-mexute-zeda b {
+    font-size: 3rem;
+    color: white;
+    text-shadow: none;
+  }
+  .index-mexute .index-mexute-zeda p {
+    font-size: 17px;
+    color: rgb(253, 252, 252);
+  }
+  .index-mexute .index-mexute-zeda img {
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+}
+
+.burger-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+
+.burger-story {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  min-height: 35rem;
+  animation: right 1s;
+}
+.burger-story img {
+  width: 50%;
+  min-height: 25rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.4s;
+}
+.burger-story .burger-story-marjvena {
+  background-color: #cf2e2e;
+  padding: 20px;
+  width: 50%;
+  color: white;
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.burger-story .burger-story-marjvena h1 {
+  font-size: 7rem;
+  position: relative;
+  right: 11rem;
+  text-shadow: 8px 2px red;
+}
+.burger-story .burger-story-marjvena p {
+  font-size: 1.5rem;
+  display: flex;
+}
+
+@media (max-width: 800px) {
+  .burger-story {
+    flex-direction: column;
+    width: 100%;
+    margin-top: -5rem;
+    margin: 0;
+  }
+  .burger-story .burger-story-marjvena {
+    width: 100%;
+  }
+  .burger-story .burger-story-marjvena h1 {
+    left: 0;
+    font-size: 4rem;
+  }
+  .burger-story img {
+    min-height: 20rem;
+    width: 100%;
+  }
+}
+.burger-shua {
+  display: flex;
+  width: 100%;
+  min-height: 6rem;
+  justify-content: center;
+  margin-top: 20px;
+}
+.burger-shua b {
+  min-height: 6rem;
+  width: 2rem;
+  background-color: red;
+}
+.burger-shua span {
+  display: flex;
+  width: 100%;
+  max-width: 12rem;
+  min-height: 6rem;
+  background-color: white;
+  align-items: center;
+  color: red;
+  font-weight: bold;
+  font-size: 1.4rem;
+  justify-content: center;
+}
+.burger-shua .burger-shua-marjvena {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 6rem;
+  background-color: grey;
+  width: 100%;
+  max-width: 50rem;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+.burger-shua .burger-shua-marjvena p {
+  padding: 3px;
+  width: 12rem;
+  min-height: 3.5rem;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: red;
+  font-weight: bold;
+  transition: 0.5s;
+}
+
+.burger-shua-marjvena p:hover {
+  cursor: pointer;
+  background-color: rgb(145, 7, 7);
+  color: white;
+}
+
+.burger-burgerebi {
+  width: 100%;
+  max-width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  height: auto;
+  gap: 20px;
+}
+.burger-burgerebi .burger-burgerebi-sawmeli {
+  height: 40rem;
+  width: 100%;
+  max-width: 22rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.burger-burgerebi .burger-burgerebi-sawmeli img {
+  width: 100%;
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 20rem;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+.burger-burgerebi .burger-burgerebi-sawmeli img:hover {
+  transform: scale(1.07);
+  cursor: pointer;
+}
+.burger-burgerebi .burger-burgerebi-sawmeli b {
+  font-size: 2rem;
+  color: red;
+}
+.burger-burgerebi .burger-burgerebi-sawmeli button {
+  width: 50%;
+  border: none;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 11px;
+  min-height: 3rem;
+  transition: 0.4s;
+}
+.burger-burgerebi button:hover {
+  background-color: rgb(156, 9, 9);
+  cursor: pointer;
+}
+
+.burger-burgerebi-sawmeli-FRI {
+  height: 40rem;
+  width: 100%;
+  max-width: 40rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.burger-burgerebi-sawmeli-FRI img {
+  width: 100%;
+  max-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 20rem;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+.burger-burgerebi-sawmeli-FRI img:hover {
+  transform: scale(1.07);
+  cursor: pointer;
+}
+.burger-burgerebi-sawmeli-FRI b {
+  font-size: 2rem;
+  color: red;
+}
+.burger-burgerebi-sawmeli-FRI button {
+  width: 50%;
+  border: none;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 11px;
+  min-height: 3rem;
+  transition: 0.4s;
+}
+
+button:hover {
+  background-color: rgb(156, 9, 9);
+  cursor: pointer;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}/*# sourceMappingURL=style.css.map */

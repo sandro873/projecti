@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+font-family: 'poppins', sans-serif;}
+.logo-main{
+height: auto;
+display: flex;
+flex-direction: column;
+gap: 40px;
+justify-content: center;
+align-items: center;
+width: 100%;
+max-width: 100%;
+}
+.crew-pirveli{
+   display: flex;
+//    margin-bottom: 150rem;
+
+   width: 100%;
+   max-width: 100%;
+   justify-content: center;
+   height: auto;
+//    padding-left: 90px;
+   animation: right 1s;
+
+   
+   
+   img{
+width: 100%;
+  
+    height: 30rem;
+    object-fit: cover;
+    transition: 0.4s;
+
+   }
+   .crew-marjvena{
+    background-color:   #cf2e2e;
+    padding: 20px;
+    max-width: 50rem;
+    color: white;
+    min-height: 20rem; 
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    
+    h1{
+        font-size: 7rem;
+        position: relative;
+        right: 11rem;
+        text-shadow: 8px 2px red ;
+    }
+    p{
+        font-size: 1.5rem;
+        display: flex;
+
+    }
+   }
+}
+@media(max-width:800px){
+    .crew-pirveli{
+        flex-direction: column;
+        width: 100%;
+        
+        margin-top: -5rem;
+        margin: 0;
+
+    
+
+img{
+ min-height: 20rem;
+ width: 100%;
+}
+    }
+h1{
+left: 0;
+
+
+}
+
+}
+.crew-didi{
+    width: 100%;
+    max-width: 100%;
+    background-color: gray;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+   .crew-zeda{
+   display: flex;
+//    margin-bottom: 150rem;
+
+   width: 100%;
+   max-width: 100%;
+   justify-content: center;
+   height: auto;
+//    padding-left: 90px;
+   animation: right 1s;
+
+   
+   
+   img{
+width: 100%;
+  
+    height: 30rem;
+    object-fit: cover;
+    transition: 0.4s;
+
+
+   }
+   .crew-zeda-marjvena{
+  
+    padding: 20px;
+    max-width: 50rem;
+    color: white;
+    min-height: 20rem; 
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+
+    
+    h1{
+        font-size: 7rem;
+        position: relative;
+        right: 11rem;
+        text-shadow: 8px 2px black ;
+    }
+    p{
+        font-size: 1.5rem;
+        display: flex;
+
+    }
+   }
+}
+.crew-fotoebi{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 10px;
+ margin-bottom: 2.5rem;
+ flex-wrap: wrap;
+    img{
+        height: 16rem;
+        width: 18rem;
+        border-radius: 9px;
+        transition: 0.4s;
+    }
+    img:hover{
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+
+}
+}
+@media(max-width:1000px){
+    .crew-didi{
+        padding: 0;
+        padding-top: 20px;
+    }
+    .crew-zeda{
+        flex-direction: column;
+        width: 100%;
+        
+      
+    padding: 0;
+    margin: 0;
+
+    
+
+img{
+ min-height: 20rem;
+ width: 100%;
+
+}
+    }
+.crew-zeda-marjvena{
+    h1{
+left: 0;
+position: static;
+font-size: 4rem;
+
+
+}
+}
+
+}

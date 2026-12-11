@@ -1,0 +1,16 @@
+@use 'about';
+@use 'contact';
+@use 'menu';
+@use 'login';
+@use 'header';
+@use 'footer';
+@use 'crew';
+@use 'index';
+@use 'burger';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
